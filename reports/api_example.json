@@ -1,0 +1,30 @@
+{
+  "request_id": "d2f19ed084ac459a933d1924dcc4e0ab",
+  "probability_default": 0.7326,
+  "decision": "high_risk",
+  "threshold": 0.5,
+  "top_factors": [
+    {
+      "feature": "duration",
+      "value": 48.0,
+      "shap_value": 0.8194,
+      "effect": "increases_risk"
+    },
+    {
+      "feature": "checking_status",
+      "value": "<0",
+      "shap_value": 0.7394,
+      "effect": "increases_risk"
+    },
+    {
+      "feature": "credit_amount",
+      "value": 5951.0,
+      "shap_value": -0.3832,
+      "effect": "decreases_risk"
+    }
+  ],
+  "base_value_log_odds": 0.1206,
+  "explanation_text": "Risque de défaut ÉLEVÉ (probabilité 73%). Principaux facteurs : la durée du crédit (mois) (48.0) augmente le risque ; le solde du compte courant (<0) augmente le risque ; le montant demandé (5951.0) réduit le risque.",
+  "explanation_generator": "template",
+  "model_version": "1"
+}

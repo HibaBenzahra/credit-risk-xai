@@ -1,0 +1,228 @@
+{
+  "summary": {
+    "n_reference": 800,
+    "n_current": 200,
+    "overall_status": "ALERT",
+    "max_shap_psi_important": 3.3551,
+    "importance_weighted_shap_psi": 0.7546,
+    "max_shap_psi": 3.3551,
+    "n_features_shap_alert": 3,
+    "max_feature_psi": 3.1406,
+    "prediction_psi": 0.7906,
+    "mean_proba_reference": 0.3906,
+    "mean_proba_current": 0.6231,
+    "shap_importance_rank_spearman": 0.9835,
+    "top3_reference": [
+      "checking_status",
+      "duration",
+      "credit_amount"
+    ],
+    "top3_current": [
+      "checking_status",
+      "credit_amount",
+      "duration"
+    ]
+  },
+  "per_feature": [
+    {
+      "feature": "duration",
+      "importance_share": 0.1195,
+      "shap_psi": 3.3551,
+      "shap_ks": 0.5225,
+      "shap_ks_pvalue": 0.0,
+      "feature_psi": 3.1406,
+      "mean_abs_shap_ref": 0.4633,
+      "mean_abs_shap_cur": 0.3891,
+      "shap_status": "ALERT"
+    },
+    {
+      "feature": "savings_status",
+      "importance_share": 0.08,
+      "shap_psi": 1.9159,
+      "shap_ks": 0.4913,
+      "shap_ks_pvalue": 0.0,
+      "feature_psi": 0.2966,
+      "mean_abs_shap_ref": 0.3104,
+      "mean_abs_shap_cur": 0.338,
+      "shap_status": "ALERT"
+    },
+    {
+      "feature": "property_magnitude",
+      "importance_share": 0.0425,
+      "shap_psi": 0.6314,
+      "shap_ks": 0.1913,
+      "shap_ks_pvalue": 1e-05,
+      "feature_psi": 0.0009,
+      "mean_abs_shap_ref": 0.1647,
+      "mean_abs_shap_cur": 0.142,
+      "shap_status": "IGNORED"
+    },
+    {
+      "feature": "checking_status",
+      "importance_share": 0.1838,
+      "shap_psi": 0.443,
+      "shap_ks": 0.3025,
+      "shap_ks_pvalue": 0.0,
+      "feature_psi": 0.4141,
+      "mean_abs_shap_ref": 0.7129,
+      "mean_abs_shap_cur": 0.7195,
+      "shap_status": "ALERT"
+    },
+    {
+      "feature": "installment_rate",
+      "importance_share": 0.0339,
+      "shap_psi": 0.4163,
+      "shap_ks": 0.2175,
+      "shap_ks_pvalue": 0.0,
+      "feature_psi": 0.0241,
+      "mean_abs_shap_ref": 0.1313,
+      "mean_abs_shap_cur": 0.1619,
+      "shap_status": "IGNORED"
+    },
+    {
+      "feature": "other_parties",
+      "importance_share": 0.014,
+      "shap_psi": 0.357,
+      "shap_ks": 0.2338,
+      "shap_ks_pvalue": 0.0,
+      "feature_psi": 0.0159,
+      "mean_abs_shap_ref": 0.0544,
+      "mean_abs_shap_cur": 0.08,
+      "shap_status": "IGNORED"
+    },
+    {
+      "feature": "num_dependents",
+      "importance_share": 0.0114,
+      "shap_psi": 0.3405,
+      "shap_ks": 0.21,
+      "shap_ks_pvalue": 0.0,
+      "feature_psi": 0.005,
+      "mean_abs_shap_ref": 0.044,
+      "mean_abs_shap_cur": 0.0291,
+      "shap_status": "IGNORED"
+    },
+    {
+      "feature": "own_telephone",
+      "importance_share": 0.0335,
+      "shap_psi": 0.3024,
+      "shap_ks": 0.1212,
+      "shap_ks_pvalue": 0.01715,
+      "feature_psi": 0.0005,
+      "mean_abs_shap_ref": 0.13,
+      "mean_abs_shap_cur": 0.1016,
+      "shap_status": "IGNORED"
+    },
+    {
+      "feature": "other_payment_plans",
+      "importance_share": 0.0518,
+      "shap_psi": 0.228,
+      "shap_ks": 0.2,
+      "shap_ks_pvalue": 0.0,
+      "feature_psi": 0.0021,
+      "mean_abs_shap_ref": 0.2011,
+      "mean_abs_shap_cur": 0.1815,
+      "shap_status": "WARNING"
+    },
+    {
+      "feature": "job",
+      "importance_share": 0.0071,
+      "shap_psi": 0.1628,
+      "shap_ks": 0.1412,
+      "shap_ks_pvalue": 0.00314,
+      "feature_psi": 0.0109,
+      "mean_abs_shap_ref": 0.0274,
+      "mean_abs_shap_cur": 0.0234,
+      "shap_status": "IGNORED"
+    },
+    {
+      "feature": "purpose",
+      "importance_share": 0.0551,
+      "shap_psi": 0.1521,
+      "shap_ks": 0.085,
+      "shap_ks_pvalue": 0.1914,
+      "feature_psi": 0.0727,
+      "mean_abs_shap_ref": 0.2136,
+      "mean_abs_shap_cur": 0.174,
+      "shap_status": "WARNING"
+    },
+    {
+      "feature": "credit_amount",
+      "importance_share": 0.102,
+      "shap_psi": 0.1503,
+      "shap_ks": 0.1287,
+      "shap_ks_pvalue": 0.00936,
+      "feature_psi": 0.7417,
+      "mean_abs_shap_ref": 0.3954,
+      "mean_abs_shap_cur": 0.4369,
+      "shap_status": "WARNING"
+    },
+    {
+      "feature": "employment",
+      "importance_share": 0.0644,
+      "shap_psi": 0.1425,
+      "shap_ks": 0.0787,
+      "shap_ks_pvalue": 0.26594,
+      "feature_psi": 0.0477,
+      "mean_abs_shap_ref": 0.2499,
+      "mean_abs_shap_cur": 0.2303,
+      "shap_status": "WARNING"
+    },
+    {
+      "feature": "residence_since",
+      "importance_share": 0.0124,
+      "shap_psi": 0.1218,
+      "shap_ks": 0.1588,
+      "shap_ks_pvalue": 0.00057,
+      "feature_psi": 0.0146,
+      "mean_abs_shap_ref": 0.0481,
+      "mean_abs_shap_cur": 0.044,
+      "shap_status": "IGNORED"
+    },
+    {
+      "feature": "age",
+      "importance_share": 0.0403,
+      "shap_psi": 0.0915,
+      "shap_ks": 0.0925,
+      "shap_ks_pvalue": 0.12463,
+      "feature_psi": 0.0725,
+      "mean_abs_shap_ref": 0.1563,
+      "mean_abs_shap_cur": 0.1594,
+      "shap_status": "IGNORED"
+    },
+    {
+      "feature": "existing_credits",
+      "importance_share": 0.0217,
+      "shap_psi": 0.0755,
+      "shap_ks": 0.0675,
+      "shap_ks_pvalue": 0.44823,
+      "feature_psi": 0.0188,
+      "mean_abs_shap_ref": 0.084,
+      "mean_abs_shap_cur": 0.0816,
+      "shap_status": "IGNORED"
+    },
+    {
+      "feature": "credit_history",
+      "importance_share": 0.0946,
+      "shap_psi": 0.0533,
+      "shap_ks": 0.0775,
+      "shap_ks_pvalue": 0.28311,
+      "feature_psi": 0.0138,
+      "mean_abs_shap_ref": 0.3668,
+      "mean_abs_shap_cur": 0.3291,
+      "shap_status": "OK"
+    },
+    {
+      "feature": "housing",
+      "importance_share": 0.0321,
+      "shap_psi": 0.04,
+      "shap_ks": 0.0788,
+      "shap_ks_pvalue": 0.26594,
+      "feature_psi": 0.0002,
+      "mean_abs_shap_ref": 0.1243,
+      "mean_abs_shap_cur": 0.1256,
+      "shap_status": "IGNORED"
+    }
+  ],
+  "scenario": "drift",
+  "model_version": "1"
+}

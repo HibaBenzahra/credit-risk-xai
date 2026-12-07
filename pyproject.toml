@@ -1,0 +1,17 @@
+[project]
+name = "credit-risk-xai"
+version = "1.0.0"
+description = "Explainable credit default prediction with SHAP integrated in an MLOps pipeline"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B"]
+ignore = ["E702", "B008"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::UserWarning", "ignore::FutureWarning"]

@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+mlflow.db
+mlruns/
+artifacts/
+logs/
+reports/drift/*_evidently_shap.html
+.env
+
+# Rapport (non publié)
+reports/latex/
+reports/rapport.md

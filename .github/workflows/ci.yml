@@ -1,0 +1,59 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lint-test-explain:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Lint (ruff)
+        run: ruff check src monitoring tests
+
+      - name: Train model + log model, explainer and SHAP to MLflow
+        run: python -m src.train
+
+      - name: Unit + API tests
+        run: pytest -q --ignore=tests/test_shap_consistency.py
+
+      - name: Explanation validation (SHAP consistency + ranking control vs baseline)
+        run: pytest -q tests/test_shap_consistency.py
+
+      - name: Explanation drift report (stable / drift / irrelevant + sweep)
+        run: python -m monitoring.drift_report --all --sweep --no-evidently
+
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reports
+          path: |
+            reports/
+            artifacts/global_explanation.json
+            artifacts/metadata.json
+
+  docker:
+    runs-on: ubuntu-latest
+    needs: lint-test-explain
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image (trains the model at build time)
+        run: docker build -t credit-risk-xai .
+      - name: Smoke test /health and /predict
+        run: |
+          docker run -d -p 8000:8000 --name api credit-risk-xai
+          for i in $(seq 1 30); do curl -sf http://localhost:8000/health && break; sleep 2; done
+          curl -sf -X POST http://localhost:8000/predict -H "Content-Type: application/json" \
+            -d @tests/sample_request.json

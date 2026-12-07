@@ -1,0 +1,228 @@
+{
+  "summary": {
+    "n_reference": 800,
+    "n_current": 201,
+    "overall_status": "ALERT",
+    "max_shap_psi_important": 1.2799,
+    "importance_weighted_shap_psi": 0.3811,
+    "max_shap_psi": 1.2799,
+    "n_features_shap_alert": 3,
+    "max_feature_psi": 1.593,
+    "prediction_psi": 0.5176,
+    "mean_proba_reference": 0.3906,
+    "mean_proba_current": 0.5499,
+    "shap_importance_rank_spearman": 0.9649,
+    "top3_reference": [
+      "checking_status",
+      "duration",
+      "credit_amount"
+    ],
+    "top3_current": [
+      "checking_status",
+      "credit_amount",
+      "savings_status"
+    ]
+  },
+  "per_feature": [
+    {
+      "feature": "duration",
+      "importance_share": 0.1195,
+      "shap_psi": 1.2799,
+      "shap_ks": 0.3656,
+      "shap_ks_pvalue": 0.0,
+      "feature_psi": 1.593,
+      "mean_abs_shap_ref": 0.4633,
+      "mean_abs_shap_cur": 0.3294,
+      "shap_status": "ALERT"
+    },
+    {
+      "feature": "savings_status",
+      "importance_share": 0.08,
+      "shap_psi": 0.8506,
+      "shap_ks": 0.3243,
+      "shap_ks_pvalue": 0.0,
+      "feature_psi": 0.1842,
+      "mean_abs_shap_ref": 0.3104,
+      "mean_abs_shap_cur": 0.3782,
+      "shap_status": "ALERT"
+    },
+    {
+      "feature": "property_magnitude",
+      "importance_share": 0.0425,
+      "shap_psi": 0.4876,
+      "shap_ks": 0.2016,
+      "shap_ks_pvalue": 0.0,
+      "feature_psi": 0.0058,
+      "mean_abs_shap_ref": 0.1647,
+      "mean_abs_shap_cur": 0.1353,
+      "shap_status": "IGNORED"
+    },
+    {
+      "feature": "checking_status",
+      "importance_share": 0.1838,
+      "shap_psi": 0.3769,
+      "shap_ks": 0.2249,
+      "shap_ks_pvalue": 0.0,
+      "feature_psi": 0.252,
+      "mean_abs_shap_ref": 0.7129,
+      "mean_abs_shap_cur": 0.6877,
+      "shap_status": "ALERT"
+    },
+    {
+      "feature": "installment_rate",
+      "importance_share": 0.0339,
+      "shap_psi": 0.3542,
+      "shap_ks": 0.2049,
+      "shap_ks_pvalue": 0.0,
+      "feature_psi": 0.0746,
+      "mean_abs_shap_ref": 0.1313,
+      "mean_abs_shap_cur": 0.1456,
+      "shap_status": "IGNORED"
+    },
+    {
+      "feature": "num_dependents",
+      "importance_share": 0.0114,
+      "shap_psi": 0.1889,
+      "shap_ks": 0.1739,
+      "shap_ks_pvalue": 0.0001,
+      "feature_psi": 0.0009,
+      "mean_abs_shap_ref": 0.044,
+      "mean_abs_shap_cur": 0.0337,
+      "shap_status": "IGNORED"
+    },
+    {
+      "feature": "job",
+      "importance_share": 0.0071,
+      "shap_psi": 0.1668,
+      "shap_ks": 0.1687,
+      "shap_ks_pvalue": 0.00018,
+      "feature_psi": 0.0551,
+      "mean_abs_shap_ref": 0.0274,
+      "mean_abs_shap_cur": 0.0235,
+      "shap_status": "IGNORED"
+    },
+    {
+      "feature": "other_payment_plans",
+      "importance_share": 0.0518,
+      "shap_psi": 0.1523,
+      "shap_ks": 0.1688,
+      "shap_ks_pvalue": 0.00018,
+      "feature_psi": 0.001,
+      "mean_abs_shap_ref": 0.2011,
+      "mean_abs_shap_cur": 0.1912,
+      "shap_status": "WARNING"
+    },
+    {
+      "feature": "other_parties",
+      "importance_share": 0.014,
+      "shap_psi": 0.1513,
+      "shap_ks": 0.1517,
+      "shap_ks_pvalue": 0.00107,
+      "feature_psi": 0.0774,
+      "mean_abs_shap_ref": 0.0544,
+      "mean_abs_shap_cur": 0.0956,
+      "shap_status": "IGNORED"
+    },
+    {
+      "feature": "housing",
+      "importance_share": 0.0321,
+      "shap_psi": 0.1309,
+      "shap_ks": 0.0926,
+      "shap_ks_pvalue": 0.11836,
+      "feature_psi": 0.0036,
+      "mean_abs_shap_ref": 0.1243,
+      "mean_abs_shap_cur": 0.1355,
+      "shap_status": "IGNORED"
+    },
+    {
+      "feature": "credit_amount",
+      "importance_share": 0.102,
+      "shap_psi": 0.1131,
+      "shap_ks": 0.0916,
+      "shap_ks_pvalue": 0.12541,
+      "feature_psi": 0.4393,
+      "mean_abs_shap_ref": 0.3954,
+      "mean_abs_shap_cur": 0.4163,
+      "shap_status": "WARNING"
+    },
+    {
+      "feature": "age",
+      "importance_share": 0.0403,
+      "shap_psi": 0.113,
+      "shap_ks": 0.0552,
+      "shap_ks_pvalue": 0.68695,
+      "feature_psi": 0.1481,
+      "mean_abs_shap_ref": 0.1563,
+      "mean_abs_shap_cur": 0.1462,
+      "shap_status": "IGNORED"
+    },
+    {
+      "feature": "residence_since",
+      "importance_share": 0.0124,
+      "shap_psi": 0.107,
+      "shap_ks": 0.1068,
+      "shap_ks_pvalue": 0.04684,
+      "feature_psi": 0.0289,
+      "mean_abs_shap_ref": 0.0481,
+      "mean_abs_shap_cur": 0.0513,
+      "shap_status": "IGNORED"
+    },
+    {
+      "feature": "credit_history",
+      "importance_share": 0.0946,
+      "shap_psi": 0.1043,
+      "shap_ks": 0.1068,
+      "shap_ks_pvalue": 0.04711,
+      "feature_psi": 0.0398,
+      "mean_abs_shap_ref": 0.3668,
+      "mean_abs_shap_cur": 0.3361,
+      "shap_status": "WARNING"
+    },
+    {
+      "feature": "employment",
+      "importance_share": 0.0644,
+      "shap_psi": 0.0903,
+      "shap_ks": 0.0961,
+      "shap_ks_pvalue": 0.09531,
+      "feature_psi": 0.0999,
+      "mean_abs_shap_ref": 0.2499,
+      "mean_abs_shap_cur": 0.2495,
+      "shap_status": "OK"
+    },
+    {
+      "feature": "purpose",
+      "importance_share": 0.0551,
+      "shap_psi": 0.0849,
+      "shap_ks": 0.0794,
+      "shap_ks_pvalue": 0.24762,
+      "feature_psi": 0.1065,
+      "mean_abs_shap_ref": 0.2136,
+      "mean_abs_shap_cur": 0.1904,
+      "shap_status": "OK"
+    },
+    {
+      "feature": "own_telephone",
+      "importance_share": 0.0335,
+      "shap_psi": 0.0543,
+      "shap_ks": 0.0847,
+      "shap_ks_pvalue": 0.18649,
+      "feature_psi": 0.0011,
+      "mean_abs_shap_ref": 0.13,
+      "mean_abs_shap_cur": 0.1227,
+      "shap_status": "IGNORED"
+    },
+    {
+      "feature": "existing_credits",
+      "importance_share": 0.0217,
+      "shap_psi": 0.045,
+      "shap_ks": 0.0607,
+      "shap_ks_pvalue": 0.57004,
+      "feature_psi": 0.0264,
+      "mean_abs_shap_ref": 0.084,
+      "mean_abs_shap_cur": 0.0834,
+      "shap_status": "IGNORED"
+    }
+  ],
+  "scenario": "logs",
+  "model_version": "1"
+}

@@ -1,0 +1,43 @@
+{
+  "ranking": [
+    "checking_status",
+    "duration",
+    "credit_amount",
+    "credit_history",
+    "savings_status",
+    "employment",
+    "purpose",
+    "other_payment_plans",
+    "property_magnitude",
+    "age",
+    "own_telephone",
+    "housing",
+    "installment_rate",
+    "existing_credits",
+    "other_parties",
+    "residence_since",
+    "num_dependents",
+    "job"
+  ],
+  "mean_abs_shap": {
+    "checking_status": 0.694,
+    "duration": 0.465162,
+    "credit_amount": 0.392619,
+    "credit_history": 0.345612,
+    "savings_status": 0.31969,
+    "employment": 0.254184,
+    "purpose": 0.205256,
+    "other_payment_plans": 0.204599,
+    "property_magnitude": 0.159691,
+    "age": 0.142887,
+    "own_telephone": 0.129595,
+    "housing": 0.12748,
+    "installment_rate": 0.125077,
+    "existing_credits": 0.082359,
+    "other_parties": 0.074549,
+    "residence_since": 0.045883,
+    "num_dependents": 0.042756,
+    "job": 0.026241
+  },
+  "model_version": "1"
+}

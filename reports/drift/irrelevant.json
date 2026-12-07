@@ -1,0 +1,228 @@
+{
+  "summary": {
+    "n_reference": 800,
+    "n_current": 200,
+    "overall_status": "WARNING",
+    "max_shap_psi_important": 0.1752,
+    "importance_weighted_shap_psi": 0.1777,
+    "max_shap_psi": 1.7789,
+    "n_features_shap_alert": 0,
+    "max_feature_psi": 2.6817,
+    "prediction_psi": 0.0761,
+    "mean_proba_reference": 0.3906,
+    "mean_proba_current": 0.3965,
+    "shap_importance_rank_spearman": 0.9525,
+    "top3_reference": [
+      "checking_status",
+      "duration",
+      "credit_amount"
+    ],
+    "top3_current": [
+      "checking_status",
+      "duration",
+      "credit_amount"
+    ]
+  },
+  "per_feature": [
+    {
+      "feature": "existing_credits",
+      "importance_share": 0.0217,
+      "shap_psi": 1.7789,
+      "shap_ks": 0.55,
+      "shap_ks_pvalue": 0.0,
+      "feature_psi": 1.6417,
+      "mean_abs_shap_ref": 0.084,
+      "mean_abs_shap_cur": 0.1382,
+      "shap_status": "IGNORED"
+    },
+    {
+      "feature": "own_telephone",
+      "importance_share": 0.0335,
+      "shap_psi": 1.6325,
+      "shap_ks": 0.5337,
+      "shap_ks_pvalue": 0.0,
+      "feature_psi": 1.09,
+      "mean_abs_shap_ref": 0.13,
+      "mean_abs_shap_cur": 0.2364,
+      "shap_status": "IGNORED"
+    },
+    {
+      "feature": "num_dependents",
+      "importance_share": 0.0114,
+      "shap_psi": 1.5074,
+      "shap_ks": 0.5625,
+      "shap_ks_pvalue": 0.0,
+      "feature_psi": 2.6817,
+      "mean_abs_shap_ref": 0.044,
+      "mean_abs_shap_cur": 0.0568,
+      "shap_status": "IGNORED"
+    },
+    {
+      "feature": "job",
+      "importance_share": 0.0071,
+      "shap_psi": 0.1847,
+      "shap_ks": 0.1113,
+      "shap_ks_pvalue": 0.03633,
+      "feature_psi": 0.0109,
+      "mean_abs_shap_ref": 0.0274,
+      "mean_abs_shap_cur": 0.0306,
+      "shap_status": "IGNORED"
+    },
+    {
+      "feature": "purpose",
+      "importance_share": 0.0551,
+      "shap_psi": 0.1752,
+      "shap_ks": 0.1175,
+      "shap_ks_pvalue": 0.0229,
+      "feature_psi": 0.0727,
+      "mean_abs_shap_ref": 0.2136,
+      "mean_abs_shap_cur": 0.2009,
+      "shap_status": "WARNING"
+    },
+    {
+      "feature": "installment_rate",
+      "importance_share": 0.0339,
+      "shap_psi": 0.1423,
+      "shap_ks": 0.1125,
+      "shap_ks_pvalue": 0.03319,
+      "feature_psi": 0.0241,
+      "mean_abs_shap_ref": 0.1313,
+      "mean_abs_shap_cur": 0.1034,
+      "shap_status": "IGNORED"
+    },
+    {
+      "feature": "savings_status",
+      "importance_share": 0.08,
+      "shap_psi": 0.1267,
+      "shap_ks": 0.125,
+      "shap_ks_pvalue": 0.01273,
+      "feature_psi": 0.037,
+      "mean_abs_shap_ref": 0.3104,
+      "mean_abs_shap_cur": 0.3301,
+      "shap_status": "WARNING"
+    },
+    {
+      "feature": "checking_status",
+      "importance_share": 0.1838,
+      "shap_psi": 0.0812,
+      "shap_ks": 0.065,
+      "shap_ks_pvalue": 0.49665,
+      "feature_psi": 0.0005,
+      "mean_abs_shap_ref": 0.7129,
+      "mean_abs_shap_cur": 0.677,
+      "shap_status": "OK"
+    },
+    {
+      "feature": "other_parties",
+      "importance_share": 0.014,
+      "shap_psi": 0.0747,
+      "shap_ks": 0.055,
+      "shap_ks_pvalue": 0.70606,
+      "feature_psi": 0.0159,
+      "mean_abs_shap_ref": 0.0544,
+      "mean_abs_shap_cur": 0.0733,
+      "shap_status": "IGNORED"
+    },
+    {
+      "feature": "employment",
+      "importance_share": 0.0644,
+      "shap_psi": 0.0681,
+      "shap_ks": 0.035,
+      "shap_ks_pvalue": 0.98747,
+      "feature_psi": 0.0477,
+      "mean_abs_shap_ref": 0.2499,
+      "mean_abs_shap_cur": 0.2512,
+      "shap_status": "OK"
+    },
+    {
+      "feature": "residence_since",
+      "importance_share": 0.0124,
+      "shap_psi": 0.0648,
+      "shap_ks": 0.0637,
+      "shap_ks_pvalue": 0.52173,
+      "feature_psi": 0.0146,
+      "mean_abs_shap_ref": 0.0481,
+      "mean_abs_shap_cur": 0.0473,
+      "shap_status": "IGNORED"
+    },
+    {
+      "feature": "credit_history",
+      "importance_share": 0.0946,
+      "shap_psi": 0.0606,
+      "shap_ks": 0.095,
+      "shap_ks_pvalue": 0.10714,
+      "feature_psi": 0.0138,
+      "mean_abs_shap_ref": 0.3668,
+      "mean_abs_shap_cur": 0.3497,
+      "shap_status": "OK"
+    },
+    {
+      "feature": "credit_amount",
+      "importance_share": 0.102,
+      "shap_psi": 0.0412,
+      "shap_ks": 0.0438,
+      "shap_ks_pvalue": 0.91172,
+      "feature_psi": 0.0405,
+      "mean_abs_shap_ref": 0.3954,
+      "mean_abs_shap_cur": 0.3937,
+      "shap_status": "OK"
+    },
+    {
+      "feature": "age",
+      "importance_share": 0.0403,
+      "shap_psi": 0.0402,
+      "shap_ks": 0.0638,
+      "shap_ks_pvalue": 0.52173,
+      "feature_psi": 0.0725,
+      "mean_abs_shap_ref": 0.1563,
+      "mean_abs_shap_cur": 0.1442,
+      "shap_status": "IGNORED"
+    },
+    {
+      "feature": "property_magnitude",
+      "importance_share": 0.0425,
+      "shap_psi": 0.0387,
+      "shap_ks": 0.075,
+      "shap_ks_pvalue": 0.31978,
+      "feature_psi": 0.0009,
+      "mean_abs_shap_ref": 0.1647,
+      "mean_abs_shap_cur": 0.165,
+      "shap_status": "IGNORED"
+    },
+    {
+      "feature": "duration",
+      "importance_share": 0.1195,
+      "shap_psi": 0.0364,
+      "shap_ks": 0.0425,
+      "shap_ks_pvalue": 0.92792,
+      "feature_psi": 0.0064,
+      "mean_abs_shap_ref": 0.4633,
+      "mean_abs_shap_cur": 0.4605,
+      "shap_status": "OK"
+    },
+    {
+      "feature": "other_payment_plans",
+      "importance_share": 0.0518,
+      "shap_psi": 0.0343,
+      "shap_ks": 0.0537,
+      "shap_ks_pvalue": 0.7323,
+      "feature_psi": 0.0021,
+      "mean_abs_shap_ref": 0.2011,
+      "mean_abs_shap_cur": 0.2086,
+      "shap_status": "OK"
+    },
+    {
+      "feature": "housing",
+      "importance_share": 0.0321,
+      "shap_psi": 0.0259,
+      "shap_ks": 0.0538,
+      "shap_ks_pvalue": 0.7323,
+      "feature_psi": 0.0002,
+      "mean_abs_shap_ref": 0.1243,
+      "mean_abs_shap_cur": 0.118,
+      "shap_status": "IGNORED"
+    }
+  ],
+  "scenario": "irrelevant",
+  "model_version": "1"
+}
